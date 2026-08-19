@@ -35,6 +35,7 @@ export async function POST(request) {
       model: getModel(),
       system,
       messages,
+      maxOutputTokens: 2048,
     });
 
     return result.toTextStreamResponse();
